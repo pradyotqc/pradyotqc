@@ -87,9 +87,8 @@
 
   <!-- Right Telemetry Node -->
   <g transform="translate(884, 72)" text-anchor="end">
-    <circle cx="-242" cy="-3.5" r="3" fill="#818cf8" class="beacon-ind-v3" />
     <text x="0" y="0" fill="#64748b" font-size="9.5" font-weight="600" class="ftr-font-v3">
-      [ COHERENCE: LOCKED • FIDELITY: 99.98% ]
+      <tspan fill="#818cf8">●</tspan>  [ COHERENCE: LOCKED • FIDELITY: 99.98% ]
     </text>
   </g>
 </svg>

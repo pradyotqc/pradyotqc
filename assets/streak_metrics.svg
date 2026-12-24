@@ -1,21 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 220" width="100%" height="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 206" width="100%" height="100%" role="img" aria-label="Live GitHub Streak and Repository Metrics for pradyotqc">
   <defs>
-    <!-- Background Grid -->
     <pattern id="st-grid" width="22" height="22" patternUnits="userSpaceOnUse">
-      <path d="M 22 0 L 0 0 0 22" fill="none" stroke="#131c2e" stroke-width="0.75" opacity="0.6" />
-      <circle cx="22" cy="0" r="1.1" fill="#22d3ee" opacity="0.25" />
+      <path d="M 22 0 L 0 0 0 22" fill="none" stroke="#131c2e" stroke-width="0.75" opacity="0.55" />
+      <circle cx="22" cy="0" r="1.0" fill="#22d3ee" opacity="0.22" />
     </pattern>
 
-    <!-- Glow Filters -->
-    <filter id="st-glow-cyan" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="3.5" result="blur" />
+    <linearGradient id="st-border-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.5" />
+      <stop offset="50%" stop-color="#1e293b" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.5" />
+    </linearGradient>
+
+    <clipPath id="lang-bar-clip">
+      <rect x="0" y="0" width="186" height="8" rx="4" />
+    </clipPath>
+
+    <filter id="st-glow-c" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.6" result="blur" />
       <feMerge>
         <feMergeNode in="blur" />
         <feMergeNode in="SourceGraphic" />
       </feMerge>
     </filter>
-    <filter id="st-glow-purple" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="3.5" result="blur" />
+
+    <filter id="st-glow-p" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.6" result="blur" />
       <feMerge>
         <feMergeNode in="blur" />
         <feMergeNode in="SourceGraphic" />
@@ -23,169 +32,139 @@
     </filter>
 
     <style>
-      .st-font {
-        font-family: ui-monospace, 'SF Mono', 'Cascadia Code', 'JetBrains Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace;
-      }
+      .st-font { font-family: ui-monospace, 'SF Mono', 'Cascadia Code', 'JetBrains Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace; }
 
-      /* Flame and Glow Pulse */
-      @keyframes flameDance {
-        0%, 100% { transform: scale(1); filter: drop-shadow(0 0 3px #22d3ee); }
-        50% { transform: scale(1.15) translateY(-2px); filter: drop-shadow(0 0 10px #22d3ee); }
-      }
-      @keyframes flameInnerFlicker {
-        0%, 100% { opacity: 0.9; }
-        50% { opacity: 0.5; }
+      @keyframes stFlame {
+        0%, 100% { transform: scale(1); opacity: 0.92; }
+        50% { transform: scale(1.08); opacity: 1; }
       }
       .flame-core {
-        transform-origin: 35px 35px;
-        animation: flameDance 2s ease-in-out infinite;
-      }
-      .flame-flicker {
-        animation: flameInnerFlicker 1.2s ease-in-out infinite;
+        transform-box: fill-box;
+        transform-origin: center bottom;
+        animation: stFlame 2s ease-in-out infinite;
       }
 
-      /* Rotating Plasma Ring */
-      @keyframes plasmaRingSpin {
-        0% { transform: rotate(0deg); }
-        100% { transform: rotate(360deg); }
+      @keyframes stBeacon {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.25; }
       }
-      @keyframes plasmaRingReverse {
-        0% { transform: rotate(360deg); }
-        100% { transform: rotate(0deg); }
-      }
-      .ring-spin-cw {
-        transform-origin: 35px 35px;
-        animation: plasmaRingSpin 8s linear infinite;
-      }
-      .ring-spin-ccw {
-        transform-origin: 35px 35px;
-        animation: plasmaRingReverse 6s linear infinite;
-      }
-
-      /* Number Glow Pulse */
-      @keyframes numberGlow {
-        0%, 100% { opacity: 0.9; filter: drop-shadow(0 0 2px #22d3ee); }
-        50% { opacity: 1; filter: drop-shadow(0 0 8px #22d3ee); }
-      }
-      .num-cyan-pulse {
-        animation: numberGlow 2.5s ease-in-out infinite;
-      }
-
-      /* Beacon Blink */
-      @keyframes beaconBlinkSt {
-        0%, 100% { opacity: 1; filter: drop-shadow(0 0 4px #22d3ee); }
-        50% { opacity: 0.3; }
-      }
-      .beacon-st {
-        animation: beaconBlinkSt 1.3s ease-in-out infinite;
-      }
+      .beacon-st { animation: stBeacon 1.3s ease-in-out infinite; }
     </style>
   </defs>
 
-  <!-- Container Box -->
-  <rect x="10" y="10" width="900" height="200" rx="14" fill="#060911" stroke="#1e293b" stroke-width="1.6" />
-  <rect x="12" y="12" width="896" height="196" rx="12" fill="url(#st-grid)" />
+  <!-- Outer Frame -->
+  <rect x="10" y="10" width="900" height="186" rx="14" fill="#060911" stroke="url(#st-border-grad)" stroke-width="1.6" />
+  <rect x="12" y="12" width="896" height="182" rx="12" fill="url(#st-grid)" />
 
   <!-- Corner Brackets -->
   <path d="M 16 30 L 16 16 L 30 16" fill="none" stroke="#22d3ee" stroke-width="2.2" />
   <path d="M 904 30 L 904 16 L 890 16" fill="none" stroke="#22d3ee" stroke-width="2.2" />
-  <path d="M 16 190 L 16 204 L 30 204" fill="none" stroke="#22d3ee" stroke-width="2.2" />
-  <path d="M 904 190 L 904 204 L 890 204" fill="none" stroke="#22d3ee" stroke-width="2.2" />
+  <path d="M 16 176 L 16 190 L 30 190" fill="none" stroke="#22d3ee" stroke-width="2.2" />
+  <path d="M 904 176 L 904 190 L 890 190" fill="none" stroke="#22d3ee" stroke-width="2.2" />
 
-  <!-- ==================== 3 CYBER METRIC CARDS ==================== -->
+  <!-- CARD 1: CURRENT STREAK -->
+  <g transform="translate(26, 26)">
+    <rect x="0" y="0" width="204" height="154" rx="10" fill="#0b1120" stroke="#1e293b" stroke-width="1.2" />
+    <rect x="0" y="0" width="4" height="154" rx="2" fill="#22d3ee" />
+    <rect x="14" y="13" width="118" height="19" rx="4" fill="#22d3ee" fill-opacity="0.12" stroke="#22d3ee" stroke-width="0.75" />
+    <text x="73" y="26" fill="#22d3ee" font-size="8.2" font-weight="700" text-anchor="middle" class="st-font">CURRENT STREAK</text>
 
-  <!-- CARD 1: CURRENT STREAK (Left) -->
-  <g transform="translate(30, 26)">
-    <rect x="0" y="0" width="270" height="168" rx="10" fill="#0b1120" stroke="#1e293b" stroke-width="1.2" />
-    <rect x="0" y="0" width="4" height="168" rx="2" fill="#22d3ee" />
-
-    <!-- Top Badge -->
-    <rect x="16" y="14" width="160" height="20" rx="4" fill="#22d3ee" fill-opacity="0.12" stroke="#22d3ee" stroke-width="0.8" />
-    <text x="96" y="28" fill="#22d3ee" font-size="9" font-weight="700" text-anchor="middle" class="st-font">CURRENT STREAK // ACTIVE</text>
-
-    <!-- Left: Animated Cyber Plasma Flame & Ring -->
-    <g transform="translate(18, 52)">
-      <!-- Outer Rotating Orbit Ring -->
-      <circle cx="35" cy="35" r="28" fill="none" stroke="#162032" stroke-width="3" />
-      <circle cx="35" cy="35" r="28" fill="none" stroke="#22d3ee" stroke-width="3" stroke-dasharray="40 20" class="ring-spin-cw" filter="url(#st-glow-cyan)" />
-
-      <!-- Center Animated Cyber Flame -->
+    <g transform="translate(14, 48)">
+      <circle cx="28" cy="28" r="24" fill="none" stroke="#162032" stroke-width="3" />
+      <circle cx="28" cy="28" r="24" fill="none" stroke="#22d3ee" stroke-width="3" stroke-dasharray="36 18" filter="url(#st-glow-c)">
+        <animateTransform attributeName="transform" type="rotate" from="0 28 28" to="360 28 28" dur="8s" repeatCount="indefinite" />
+      </circle>
       <g class="flame-core">
-        <path d="M 35 18 C 39 25, 47 30, 47 40 C 47 48, 41 53, 35 53 C 29 53, 23 48, 23 40 C 23 32, 29 27, 35 18 Z" fill="#22d3ee" />
-        <path d="M 35 26 C 38 31, 42 35, 42 42 C 42 46, 38 49, 35 49 C 32 49, 28 46, 28 42 C 28 36, 32 32, 35 26 Z" fill="#ffffff" class="flame-flicker" />
+        <path d="M 28 14 C 31.5 20, 38 24, 38 32 C 38 38.5, 33 43, 28 43 C 23 43, 18 38.5, 18 32 C 18 25.5, 23 21.5, 28 14 Z" fill="#22d3ee" />
+        <path d="M 28 21 C 30.5 25, 34 28, 34 33.5 C 34 37, 31 39.5, 28 39.5 C 25 39.5, 22 37, 22 33.5 C 22 29, 25 25.5, 28 21 Z" fill="#f8fafc" opacity="0.88" />
       </g>
     </g>
 
-    <!-- Right: Big Bold Metric Number: 2 -->
-    <g transform="translate(105, 52)">
-      <text x="20" y="44" fill="#22d3ee" font-size="44" font-weight="800" class="st-font num-cyan-pulse">2</text>
-      <text x="20" y="66" fill="#cbd5e1" font-size="11" font-weight="700" class="st-font">DAYS STREAK</text>
-    </g>
-
-    <!-- Bottom Status Line -->
-    <line x1="16" y1="135" x2="254" y2="135" stroke="#1e293b" stroke-width="1" />
-    <circle cx="24" cy="150" r="3" fill="#22d3ee" class="beacon-st" />
-    <text x="34" y="153" fill="#38bdf8" font-size="8.5" font-weight="600" class="st-font">COHERENCE MAINTAINED</text>
+    <text x="82" y="84" fill="#22d3ee" font-size="38" font-weight="800" class="st-font">1</text>
+    <text x="82" y="102" fill="#cbd5e1" font-size="9.5" font-weight="700" class="st-font">DAY ACTIVE</text>
+    <line x1="14" y1="122" x2="190" y2="122" stroke="#1e293b" stroke-width="1" />
+    <circle cx="20" cy="137" r="2.7" fill="#22d3ee" class="beacon-st" />
+    <text x="30" y="140" fill="#94a3b8" font-size="7.6" font-weight="600" class="st-font">Dec 23, 2026</text>
   </g>
 
-  <!-- CARD 2: TOTAL CONTRIBUTIONS (Center) -->
-  <g transform="translate(325, 26)">
-    <rect x="0" y="0" width="270" height="168" rx="10" fill="#0b1120" stroke="#1e293b" stroke-width="1.2" />
-    <rect x="0" y="0" width="4" height="168" rx="2" fill="#818cf8" />
+  <!-- CARD 2: TOTAL CONTRIBUTIONS -->
+  <g transform="translate(246, 26)">
+    <rect x="0" y="0" width="204" height="154" rx="10" fill="#0b1120" stroke="#1e293b" stroke-width="1.2" />
+    <rect x="0" y="0" width="4" height="154" rx="2" fill="#818cf8" />
+    <rect x="14" y="13" width="132" height="19" rx="4" fill="#818cf8" fill-opacity="0.12" stroke="#818cf8" stroke-width="0.75" />
+    <text x="80" y="26" fill="#a78bfa" font-size="8.2" font-weight="700" text-anchor="middle" class="st-font">TOTAL CONTRIBUTIONS</text>
 
-    <!-- Top Badge -->
-    <rect x="16" y="14" width="175" height="20" rx="4" fill="#818cf8" fill-opacity="0.12" stroke="#818cf8" stroke-width="0.8" />
-    <text x="103" y="28" fill="#a78bfa" font-size="9" font-weight="700" text-anchor="middle" class="st-font">CUMULATIVE CONTRIBUTIONS</text>
-
-    <!-- Left: Dual Concentric Rotating Benchmark Arc -->
-    <g transform="translate(18, 52)">
-      <circle cx="35" cy="35" r="30" fill="none" stroke="#191530" stroke-width="3.5" />
-      <!-- Outer Arc Spin -->
-      <circle cx="35" cy="35" r="30" fill="none" stroke="#818cf8" stroke-width="3.5" stroke-dasharray="75 40" class="ring-spin-cw" filter="url(#st-glow-purple)" />
-      <!-- Inner Arc Reverse Spin -->
-      <circle cx="35" cy="35" r="22" fill="none" stroke="#a78bfa" stroke-width="2.5" stroke-dasharray="50 30" class="ring-spin-ccw" />
-      <circle cx="35" cy="35" r="5" fill="#818cf8" class="beacon-st" />
+    <g transform="translate(14, 48)">
+      <circle cx="28" cy="28" r="24" fill="none" stroke="#1b1838" stroke-width="3" />
+      <circle cx="28" cy="28" r="24" fill="none" stroke="#818cf8" stroke-width="3" stroke-dasharray="58 32" filter="url(#st-glow-p)">
+        <animateTransform attributeName="transform" type="rotate" from="0 28 28" to="360 28 28" dur="9s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="28" cy="28" r="16" fill="none" stroke="#c4b5fd" stroke-width="2" stroke-dasharray="36 24">
+        <animateTransform attributeName="transform" type="rotate" from="360 28 28" to="0 28 28" dur="6s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="28" cy="28" r="4" fill="#818cf8" class="beacon-st" />
     </g>
 
-    <!-- Right: Big Bold Metric Number: 351 -->
-    <g transform="translate(95, 52)">
-      <text x="20" y="44" fill="#ffffff" font-size="44" font-weight="800" class="st-font">351</text>
-      <text x="20" y="66" fill="#cbd5e1" font-size="11" font-weight="700" class="st-font">TOTAL COMMITS</text>
-    </g>
-
-    <!-- Bottom Status Line -->
-    <line x1="16" y1="135" x2="254" y2="135" stroke="#1e293b" stroke-width="1" />
-    <circle cx="24" cy="150" r="3" fill="#818cf8" class="beacon-st" />
-    <text x="34" y="153" fill="#a78bfa" font-size="8.5" font-weight="600" class="st-font">APR 4, 2024 – PRESENT</text>
+    <text x="80" y="84" fill="#f8fafc" font-size="34" font-weight="800" class="st-font">382</text>
+    <text x="82" y="102" fill="#cbd5e1" font-size="9.5" font-weight="700" class="st-font">ALL-TIME</text>
+    <line x1="14" y1="122" x2="190" y2="122" stroke="#1e293b" stroke-width="1" />
+    <circle cx="20" cy="137" r="2.7" fill="#818cf8" class="beacon-st" />
+    <text x="30" y="140" fill="#a78bfa" font-size="7.6" font-weight="600" class="st-font">SINCE APR 4, 2024</text>
   </g>
 
-  <!-- CARD 3: LONGEST STREAK RECORD (Right) -->
-  <g transform="translate(620, 26)">
-    <rect x="0" y="0" width="270" height="168" rx="10" fill="#0b1120" stroke="#1e293b" stroke-width="1.2" />
-    <rect x="0" y="0" width="4" height="168" rx="2" fill="#38bdf8" />
+  <!-- CARD 3: LONGEST STREAK -->
+  <g transform="translate(466, 26)">
+    <rect x="0" y="0" width="204" height="154" rx="10" fill="#0b1120" stroke="#1e293b" stroke-width="1.2" />
+    <rect x="0" y="0" width="4" height="154" rx="2" fill="#38bdf8" />
+    <rect x="14" y="13" width="118" height="19" rx="4" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-width="0.75" />
+    <text x="73" y="26" fill="#38bdf8" font-size="8.2" font-weight="700" text-anchor="middle" class="st-font">LONGEST STREAK</text>
 
-    <!-- Top Badge -->
-    <rect x="16" y="14" width="160" height="20" rx="4" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-width="0.8" />
-    <text x="96" y="28" fill="#38bdf8" font-size="9" font-weight="700" text-anchor="middle" class="st-font">HISTORICAL CADENCE</text>
-
-    <!-- Left: Rotating Reticle & Crosshairs -->
-    <g transform="translate(18, 52)">
-      <circle cx="35" cy="35" r="28" fill="none" stroke="#102538" stroke-width="2.5" />
-      <circle cx="35" cy="35" r="28" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-dasharray="30 25" class="ring-spin-cw" />
-      <line x1="35" y1="12" x2="35" y2="58" stroke="#1e3a5f" stroke-width="1.2" />
-      <line x1="12" y1="35" x2="58" y2="35" stroke="#1e3a5f" stroke-width="1.2" />
-      <circle cx="35" cy="35" r="4" fill="#38bdf8" class="beacon-st" />
+    <g transform="translate(14, 48)">
+      <circle cx="28" cy="28" r="24" fill="none" stroke="#102538" stroke-width="2.6" />
+      <circle cx="28" cy="28" r="24" fill="none" stroke="#38bdf8" stroke-width="2.6" stroke-dasharray="28 20">
+        <animateTransform attributeName="transform" type="rotate" from="0 28 28" to="360 28 28" dur="11s" repeatCount="indefinite" />
+      </circle>
+      <line x1="28" y1="8" x2="28" y2="48" stroke="#1e3a5f" stroke-width="1.1" />
+      <line x1="8" y1="28" x2="48" y2="28" stroke="#1e3a5f" stroke-width="1.1" />
+      <circle cx="28" cy="28" r="4" fill="#38bdf8" class="beacon-st" />
     </g>
 
-    <!-- Right: Metric Title -->
-    <g transform="translate(95, 52)">
-      <text x="20" y="44" fill="#38bdf8" font-size="34" font-weight="800" class="st-font">ACTIVE</text>
-      <text x="20" y="66" fill="#cbd5e1" font-size="11" font-weight="700" class="st-font">STREAK RECORD</text>
+    <text x="82" y="84" fill="#38bdf8" font-size="38" font-weight="800" class="st-font">6</text>
+    <text x="82" y="102" fill="#cbd5e1" font-size="9.5" font-weight="700" class="st-font">DAY RECORD</text>
+    <line x1="14" y1="122" x2="190" y2="122" stroke="#1e293b" stroke-width="1" />
+    <circle cx="20" cy="137" r="2.7" fill="#38bdf8" class="beacon-st" />
+    <text x="30" y="140" fill="#94a3b8" font-size="7.4" font-weight="600" class="st-font">Feb 11, 2026 – Feb 16, 2026</text>
+  </g>
+
+  <!-- CARD 4: REPO & LANGUAGE MATRIX -->
+  <g transform="translate(686, 26)">
+    <rect x="0" y="0" width="208" height="154" rx="10" fill="#0b1120" stroke="#1e293b" stroke-width="1.2" />
+    <rect x="0" y="0" width="4" height="154" rx="2" fill="#f472b6" />
+    <rect x="14" y="13" width="128" height="19" rx="4" fill="#f472b6" fill-opacity="0.12" stroke="#f472b6" stroke-width="0.75" />
+    <text x="78" y="26" fill="#f472b6" font-size="8.2" font-weight="700" text-anchor="middle" class="st-font">CODEBASE MATRIX</text>
+
+    <g transform="translate(14, 58)">
+      <text x="0" y="0" fill="#f8fafc" font-size="20" font-weight="800" class="st-font">38</text>
+      <text x="0" y="13" fill="#64748b" font-size="7.4" font-weight="700" class="st-font">REPOS</text>
+
+      <text x="66" y="0" fill="#22d3ee" font-size="20" font-weight="800" class="st-font">9</text>
+      <text x="66" y="13" fill="#64748b" font-size="7.4" font-weight="700" class="st-font">STARS</text>
+
+      <text x="128" y="0" fill="#a78bfa" font-size="20" font-weight="800" class="st-font">5</text>
+      <text x="128" y="13" fill="#64748b" font-size="7.4" font-weight="700" class="st-font">FOLLOW</text>
     </g>
 
-    <!-- Bottom Status Line -->
-    <line x1="16" y1="135" x2="254" y2="135" stroke="#1e293b" stroke-width="1" />
-    <circle cx="24" cy="150" r="3" fill="#38bdf8" class="beacon-st" />
-    <text x="34" y="153" fill="#38bdf8" font-size="8.5" font-weight="600" class="st-font">CONTINUOUS HARVEST ➔</text>
+    <!-- Stacked Language Bar -->
+    <g transform="translate(12, 88)">
+      <rect x="0" y="0" width="186" height="8" rx="4" fill="#162032" />
+      <g clip-path="url(#lang-bar-clip)">
+        <rect x="0.0" y="0" width="148.8" height="8" fill="#818cf8" /><rect x="148.8" y="0" width="18.6" height="8" fill="#22d3ee" /><rect x="167.4" y="0" width="18.6" height="8" fill="#f472b6" />
+      </g>
+    </g>
+
+    <!-- Language Legend -->
+    <g transform="translate(14, 118)">
+      <g transform="translate(0, 0)"><circle cx="3" cy="-3" r="3" fill="#818cf8" /><text x="10" y="0" fill="#cbd5e1" font-size="8.0" font-weight="600" class="st-font">Notebooks 80%</text></g><g transform="translate(96, 0)"><circle cx="3" cy="-3" r="3" fill="#22d3ee" /><text x="10" y="0" fill="#cbd5e1" font-size="8.0" font-weight="600" class="st-font">Python 10%</text></g><g transform="translate(0, 15)"><circle cx="3" cy="-3" r="3" fill="#f472b6" /><text x="10" y="0" fill="#cbd5e1" font-size="8.0" font-weight="600" class="st-font">OpenQASM 10%</text></g>
+    </g>
   </g>
 </svg>

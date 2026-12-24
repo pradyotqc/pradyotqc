@@ -1,0 +1,46 @@
+name: Update Live Quantum Telemetry
+
+on:
+  schedule:
+    # Refresh every 6 hours
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/generate_telemetry.py"
+      - ".github/workflows/update-telemetry.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  update-telemetry:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate live telemetry SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: pradyotqc
+        run: python3 scripts/generate_telemetry.py
+
+      - name: Commit updated telemetry SVGs
+        run: |
+          if git diff --quiet assets/activity_telemetry.svg assets/contribution_graph.svg assets/streak_metrics.svg; then
+            echo "Telemetry unchanged — nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/activity_telemetry.svg assets/contribution_graph.svg assets/streak_metrics.svg
+          git commit -m "chore(telemetry): update live GitHub activity SVGs"
+          git push

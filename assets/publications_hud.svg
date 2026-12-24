@@ -18,11 +18,11 @@
       .pub-font { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
 
       @keyframes pubPulseRow1 {
-        0%, 100% { border-color: #1e293b; }
+        0%, 100% { stroke: #1e293b; filter: none; }
         50% { stroke: #22d3ee; filter: drop-shadow(0 0 6px #22d3ee); }
       }
       @keyframes pubPulseRow2 {
-        0%, 100% { border-color: #1e293b; }
+        0%, 100% { stroke: #1e293b; filter: none; }
         50% { stroke: #38bdf8; filter: drop-shadow(0 0 6px #38bdf8); }
       }
 

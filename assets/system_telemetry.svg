@@ -36,8 +36,8 @@
         to { transform: rotate(360deg); }
       }
       @keyframes radarPulse {
-        0%, 100% { r: 4px; opacity: 0.9; }
-        50% { r: 7px; opacity: 0.4; }
+        0%, 100% { transform: scale(1); opacity: 0.95; }
+        50% { transform: scale(1.7); opacity: 0.35; }
       }
       @keyframes ledPulseV4 {
         0%, 100% { opacity: 1; transform: scale(1); }
@@ -61,7 +61,7 @@
       .cursor-v4 { animation: cursorBlinkV4 1s infinite; }
       .crt-line-v4 { animation: crtPassV4 4s ease-in-out infinite; }
       .radar-needle { transform-origin: 820px 145px; animation: radarSweep 6s linear infinite; }
-      .radar-blip { animation: radarPulse 2s ease-in-out infinite; }
+      .radar-blip { transform-box: fill-box; transform-origin: center; animation: radarPulse 2s ease-in-out infinite; }
       .t-led-v4 { animation: ledPulseV4 1.5s ease-in-out infinite; transform-origin: center; }
       .statevector-pulse { animation: statevectorGlow 3.5s ease-in-out infinite; }
       .prompt-pulse { animation: promptStream 2.5s ease-in-out infinite; }

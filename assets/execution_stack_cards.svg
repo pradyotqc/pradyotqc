@@ -20,23 +20,23 @@
       .esc-font { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
 
       @keyframes escPulseRow1 {
-        0%, 100% { border-color: #1e293b; }
+        0%, 100% { stroke: #1e293b; filter: none; }
         20% { stroke: #22d3ee; filter: drop-shadow(0 0 6px #22d3ee); }
       }
       @keyframes escPulseRow2 {
-        0%, 20% { border-color: #1e293b; }
+        0%, 20% { stroke: #1e293b; filter: none; }
         40% { stroke: #38bdf8; filter: drop-shadow(0 0 6px #38bdf8); }
       }
       @keyframes escPulseRow3 {
-        0%, 40% { border-color: #1e293b; }
+        0%, 40% { stroke: #1e293b; filter: none; }
         60% { stroke: #818cf8; filter: drop-shadow(0 0 6px #818cf8); }
       }
       @keyframes escPulseRow4 {
-        0%, 60% { border-color: #1e293b; }
+        0%, 60% { stroke: #1e293b; filter: none; }
         80% { stroke: #f472b6; filter: drop-shadow(0 0 6px #f472b6); }
       }
       @keyframes escPulseRow5 {
-        0%, 80% { border-color: #1e293b; }
+        0%, 80% { stroke: #1e293b; filter: none; }
         100% { stroke: #34d399; filter: drop-shadow(0 0 6px #34d399); }
       }
 

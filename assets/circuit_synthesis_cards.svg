@@ -18,15 +18,15 @@
       .csc-font { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
 
       @keyframes cscPulseRow1 {
-        0%, 100% { border-color: #1e293b; }
+        0%, 100% { stroke: #1e293b; filter: none; }
         33% { stroke: #22d3ee; filter: drop-shadow(0 0 6px #22d3ee); }
       }
       @keyframes cscPulseRow2 {
-        0%, 33% { border-color: #1e293b; }
+        0%, 33% { stroke: #1e293b; filter: none; }
         66% { stroke: #818cf8; filter: drop-shadow(0 0 6px #818cf8); }
       }
       @keyframes cscPulseRow3 {
-        0%, 66% { border-color: #1e293b; }
+        0%, 66% { stroke: #1e293b; filter: none; }
         100% { stroke: #38bdf8; filter: drop-shadow(0 0 6px #38bdf8); }
       }
 
