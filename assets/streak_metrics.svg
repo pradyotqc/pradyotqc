@@ -80,11 +80,11 @@
       </g>
     </g>
 
-    <text x="82" y="84" fill="#22d3ee" font-size="38" font-weight="800" class="st-font">2</text>
+    <text x="82" y="84" fill="#22d3ee" font-size="38" font-weight="800" class="st-font">3</text>
     <text x="82" y="102" fill="#cbd5e1" font-size="9.5" font-weight="700" class="st-font">DAYS ACTIVE</text>
     <line x1="14" y1="122" x2="190" y2="122" stroke="#1e293b" stroke-width="1" />
     <circle cx="20" cy="137" r="2.7" fill="#22d3ee" class="beacon-st" />
-    <text x="30" y="140" fill="#94a3b8" font-size="7.6" font-weight="600" class="st-font">Dec 23, 2026 – Dec 24, 2026</text>
+    <text x="30" y="140" fill="#94a3b8" font-size="7.6" font-weight="600" class="st-font">Dec 22, 2026 – Dec 24, 2026</text>
   </g>
 
   <!-- CARD 2: TOTAL CONTRIBUTIONS -->
@@ -109,7 +109,7 @@
     <text x="82" y="102" fill="#cbd5e1" font-size="9.5" font-weight="700" class="st-font">ALL-TIME</text>
     <line x1="14" y1="122" x2="190" y2="122" stroke="#1e293b" stroke-width="1" />
     <circle cx="20" cy="137" r="2.7" fill="#818cf8" class="beacon-st" />
-    <text x="30" y="140" fill="#a78bfa" font-size="7.6" font-weight="600" class="st-font">SINCE APR 5, 2024</text>
+    <text x="30" y="140" fill="#a78bfa" font-size="7.6" font-weight="600" class="st-font">SINCE APR 4, 2024</text>
   </g>
 
   <!-- CARD 3: LONGEST STREAK -->
@@ -129,11 +129,11 @@
       <circle cx="28" cy="28" r="4" fill="#38bdf8" class="beacon-st" />
     </g>
 
-    <text x="82" y="84" fill="#38bdf8" font-size="38" font-weight="800" class="st-font">6</text>
+    <text x="82" y="84" fill="#38bdf8" font-size="38" font-weight="800" class="st-font">13</text>
     <text x="82" y="102" fill="#cbd5e1" font-size="9.5" font-weight="700" class="st-font">DAY RECORD</text>
     <line x1="14" y1="122" x2="190" y2="122" stroke="#1e293b" stroke-width="1" />
     <circle cx="20" cy="137" r="2.7" fill="#38bdf8" class="beacon-st" />
-    <text x="30" y="140" fill="#94a3b8" font-size="7.4" font-weight="600" class="st-font">Feb 11, 2026 – Feb 16, 2026</text>
+    <text x="30" y="140" fill="#94a3b8" font-size="7.4" font-weight="600" class="st-font">Feb 7, 2026 – Feb 19, 2026</text>
   </g>
 
   <!-- CARD 4: REPO & LANGUAGE MATRIX -->
