@@ -105,7 +105,7 @@
       06 // LIVE GITHUB TELEMETRY &amp; QUANTUM ACTIVITY DECK
     </text>
     <text x="852" y="11" fill="#64748b" font-size="9.2" font-weight="600" letter-spacing="0.8" class="t-mono" text-anchor="end">
-      SYNCED: 2026-12-25 04:08 UTC • AUTO-REFRESH: 6H
+      SYNCED: 2026-12-25 12:55 UTC • AUTO-REFRESH: 6H
     </text>
   </g>
 
@@ -154,16 +154,16 @@
     <g transform="translate(136, 46)">
       <circle cx="45" cy="45" r="35" fill="none" stroke="#162032" stroke-width="6" />
       <circle cx="45" cy="45" r="35" fill="none" stroke="#818cf8" stroke-width="6"
-              stroke-dasharray="219.91" stroke-dashoffset="169.16"
+              stroke-dasharray="219.91" stroke-dashoffset="146.61"
               stroke-linecap="round" transform="rotate(-90 45 45)" filter="url(#act-glow-purple)" />
       <g>
         <animateTransform attributeName="transform" type="rotate" from="360 45 45" to="0 45 45" dur="9s" repeatCount="indefinite" />
         <circle cx="45" cy="10" r="2.4" fill="#ffffff" />
       </g>
-      <text x="45" y="43" fill="#ffffff" font-size="13.5" font-weight="800" text-anchor="middle" class="t-mono">3d</text>
+      <text x="45" y="43" fill="#ffffff" font-size="13.5" font-weight="800" text-anchor="middle" class="t-mono">2d</text>
       <text x="45" y="56" fill="#a78bfa" font-size="7.2" font-weight="700" text-anchor="middle" class="t-mono">STREAK</text>
       <text x="45" y="102" fill="#cbd5e1" font-size="8.7" font-weight="600" text-anchor="middle" class="t-mono">VS RECORD</text>
-      <text x="45" y="115" fill="#64748b" font-size="8" text-anchor="middle" class="t-mono">MAX: 13 DAYS</text>
+      <text x="45" y="115" fill="#64748b" font-size="8" text-anchor="middle" class="t-mono">MAX: 6 DAYS</text>
     </g>
 
     <line x1="16" y1="178" x2="232" y2="178" stroke="#1e293b" stroke-width="1" />
@@ -210,8 +210,8 @@
 
     <g clip-path="url(#ticker-window-clip)">
       <g class="ticker-move">
-        <text x="140" y="23.5" fill="#cbd5e1" font-size="9.5" font-weight="500" class="t-mono">[2026-11-25 · PUSH → PRADYOTQC]   •   [2026-12-24 · SYNC → PRADYOTQC (PYTHON)]   •   [2026-11-19 · SYNC → NOTEBOOKS (JUPYTER NOTEBOOK)]   •   [2026-11-19 · SYNC → GENERATIVE-AI-FOR-BEGINNERS (JUPYTER NOTEBOOK)]   •   [2026-11-17 · SYNC → OPENAI-COOKBOOK (JUPYTER NOTEBOOK)]   •   [2026-11-17 · SYNC → AGENTS-COURSE (MDX)]   •   </text>
-        <text x="2058" y="23.5" fill="#cbd5e1" font-size="9.5" font-weight="500" class="t-mono">[2026-11-25 · PUSH → PRADYOTQC]   •   [2026-12-24 · SYNC → PRADYOTQC (PYTHON)]   •   [2026-11-19 · SYNC → NOTEBOOKS (JUPYTER NOTEBOOK)]   •   [2026-11-19 · SYNC → GENERATIVE-AI-FOR-BEGINNERS (JUPYTER NOTEBOOK)]   •   [2026-11-17 · SYNC → OPENAI-COOKBOOK (JUPYTER NOTEBOOK)]   •   [2026-11-17 · SYNC → AGENTS-COURSE (MDX)]   •   </text>
+        <text x="140" y="23.5" fill="#cbd5e1" font-size="9.5" font-weight="500" class="t-mono">[2026-11-25 · PUSH → PRADYOTQC]   •   [2026-12-25 · SYNC → PRADYOTQC (PYTHON)]   •   [2026-11-19 · SYNC → NOTEBOOKS (JUPYTER NOTEBOOK)]   •   [2026-11-19 · SYNC → GENERATIVE-AI-FOR-BEGINNERS (JUPYTER NOTEBOOK)]   •   [2026-11-17 · SYNC → OPENAI-COOKBOOK (JUPYTER NOTEBOOK)]   •   [2026-11-17 · SYNC → AGENTS-COURSE (MDX)]   •   </text>
+        <text x="2058" y="23.5" fill="#cbd5e1" font-size="9.5" font-weight="500" class="t-mono">[2026-11-25 · PUSH → PRADYOTQC]   •   [2026-12-25 · SYNC → PRADYOTQC (PYTHON)]   •   [2026-11-19 · SYNC → NOTEBOOKS (JUPYTER NOTEBOOK)]   •   [2026-11-19 · SYNC → GENERATIVE-AI-FOR-BEGINNERS (JUPYTER NOTEBOOK)]   •   [2026-11-17 · SYNC → OPENAI-COOKBOOK (JUPYTER NOTEBOOK)]   •   [2026-11-17 · SYNC → AGENTS-COURSE (MDX)]   •   </text>
       </g>
     </g>
   </g>
