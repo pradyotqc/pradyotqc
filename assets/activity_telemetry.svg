@@ -105,7 +105,7 @@
       06 // LIVE GITHUB TELEMETRY &amp; QUANTUM ACTIVITY DECK
     </text>
     <text x="852" y="11" fill="#64748b" font-size="9.2" font-weight="600" letter-spacing="0.8" class="t-mono" text-anchor="end">
-      SYNCED: 2026-12-26 04:05 UTC • AUTO-REFRESH: 6H
+      SYNCED: 2026-12-26 12:14 UTC • AUTO-REFRESH: 6H
     </text>
   </g>
 
@@ -210,8 +210,8 @@
 
     <g clip-path="url(#ticker-window-clip)">
       <g class="ticker-move">
-        <text x="140" y="23.5" fill="#cbd5e1" font-size="9.5" font-weight="500" class="t-mono">[2026-11-25 · PUSH → PRADYOTQC]   •   [2026-12-25 · SYNC → PRADYOTQC (PYTHON)]   •   [2026-11-19 · SYNC → NOTEBOOKS (JUPYTER NOTEBOOK)]   •   [2026-11-19 · SYNC → GENERATIVE-AI-FOR-BEGINNERS (JUPYTER NOTEBOOK)]   •   [2026-11-17 · SYNC → OPENAI-COOKBOOK (JUPYTER NOTEBOOK)]   •   [2026-11-17 · SYNC → AGENTS-COURSE (MDX)]   •   </text>
-        <text x="2058" y="23.5" fill="#cbd5e1" font-size="9.5" font-weight="500" class="t-mono">[2026-11-25 · PUSH → PRADYOTQC]   •   [2026-12-25 · SYNC → PRADYOTQC (PYTHON)]   •   [2026-11-19 · SYNC → NOTEBOOKS (JUPYTER NOTEBOOK)]   •   [2026-11-19 · SYNC → GENERATIVE-AI-FOR-BEGINNERS (JUPYTER NOTEBOOK)]   •   [2026-11-17 · SYNC → OPENAI-COOKBOOK (JUPYTER NOTEBOOK)]   •   [2026-11-17 · SYNC → AGENTS-COURSE (MDX)]   •   </text>
+        <text x="140" y="23.5" fill="#cbd5e1" font-size="9.5" font-weight="500" class="t-mono">[2026-11-25 · PUSH → PRADYOTQC]   •   [2026-12-26 · SYNC → PRADYOTQC (PYTHON)]   •   [2026-11-19 · SYNC → NOTEBOOKS (JUPYTER NOTEBOOK)]   •   [2026-11-19 · SYNC → GENERATIVE-AI-FOR-BEGINNERS (JUPYTER NOTEBOOK)]   •   [2026-11-17 · SYNC → OPENAI-COOKBOOK (JUPYTER NOTEBOOK)]   •   [2026-11-17 · SYNC → AGENTS-COURSE (MDX)]   •   </text>
+        <text x="2058" y="23.5" fill="#cbd5e1" font-size="9.5" font-weight="500" class="t-mono">[2026-11-25 · PUSH → PRADYOTQC]   •   [2026-12-26 · SYNC → PRADYOTQC (PYTHON)]   •   [2026-11-19 · SYNC → NOTEBOOKS (JUPYTER NOTEBOOK)]   •   [2026-11-19 · SYNC → GENERATIVE-AI-FOR-BEGINNERS (JUPYTER NOTEBOOK)]   •   [2026-11-17 · SYNC → OPENAI-COOKBOOK (JUPYTER NOTEBOOK)]   •   [2026-11-17 · SYNC → AGENTS-COURSE (MDX)]   •   </text>
       </g>
     </g>
   </g>
