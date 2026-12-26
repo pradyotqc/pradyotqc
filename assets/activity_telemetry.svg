@@ -105,7 +105,7 @@
       06 // LIVE GITHUB TELEMETRY &amp; QUANTUM ACTIVITY DECK
     </text>
     <text x="852" y="11" fill="#64748b" font-size="9.2" font-weight="600" letter-spacing="0.8" class="t-mono" text-anchor="end">
-      SYNCED: 2026-12-26 12:14 UTC • AUTO-REFRESH: 6H
+      SYNCED: 2026-12-26 21:16 UTC • AUTO-REFRESH: 6H
     </text>
   </g>
 
@@ -163,7 +163,7 @@
       <text x="45" y="43" fill="#ffffff" font-size="13.5" font-weight="800" text-anchor="middle" class="t-mono">0d</text>
       <text x="45" y="56" fill="#a78bfa" font-size="7.2" font-weight="700" text-anchor="middle" class="t-mono">STREAK</text>
       <text x="45" y="102" fill="#cbd5e1" font-size="8.7" font-weight="600" text-anchor="middle" class="t-mono">VS RECORD</text>
-      <text x="45" y="115" fill="#64748b" font-size="8" text-anchor="middle" class="t-mono">MAX: 13 DAYS</text>
+      <text x="45" y="115" fill="#64748b" font-size="8" text-anchor="middle" class="t-mono">MAX: 6 DAYS</text>
     </g>
 
     <line x1="16" y1="178" x2="232" y2="178" stroke="#1e293b" stroke-width="1" />
